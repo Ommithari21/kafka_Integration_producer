@@ -1,10 +1,22 @@
-package com.example.producer;
+package com.example.producer.Producer_service;
 
+
+import jakarta.persistence.*;
+
+import java.time.LocalDateTime;
+
+
+@Entity
 public class Order {
-   private String  id;
+
+
+     @Id
+    private String  id;
+
     private String product_name;
     private int quantity;
     private int price;
+
 
     public String getId() {
         return id;
@@ -37,4 +49,6 @@ public class Order {
     public void setPrice(int price) {
         this.price = price;
     }
+
+
 }
